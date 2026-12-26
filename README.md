@@ -7,7 +7,7 @@
 
 <br />
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+![Section divider](./assets/divider.svg)
 
 ### `01 // OPERATOR PROFILE`
 
@@ -23,7 +23,7 @@ I operate at the intersection of **cybersecurity**, **full-stack engineering**, 
 
 <br />
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+![Section divider](./assets/divider.svg)
 
 ### `02 // VENTURE NETWORK`
 
@@ -42,7 +42,7 @@ scope    : Brand-driven web experiences, engineering craft, scalable digital pro
 
 <br />
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+![Section divider](./assets/divider.svg)
 
 ### `03 // PROJECT ARCHIVE`
 
@@ -120,7 +120,7 @@ scope    : Brand-driven web experiences, engineering craft, scalable digital pro
 
 <br />
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+![Section divider](./assets/divider.svg)
 
 ### `04 // TECHNICAL ARSENAL`
 
@@ -133,7 +133,7 @@ SYSTEMS & VCS    :: Git · GitHub · Docker
 
 <br />
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+![Section divider](./assets/divider.svg)
 
 ### `05 // RESEARCH & DEVELOPMENT`
 
@@ -148,18 +148,18 @@ SYSTEMS & VCS    :: Git · GitHub · Docker
 
 <br />
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+![Section divider](./assets/divider.svg)
 
 ### `06 // ACTIVITY MONITOR`
 
 <div align="center">
 
-<img height="162" src="https://github-readme-stats.vercel.app/api?username=Someone001&show_icons=true&hide_border=true&bg_color=050806&title_color=39FF70&icon_color=39FF70&text_color=E9F5EC&ring_color=39FF70&count_private=true" alt="GitHub statistics for Someone001" />
-<img height="162" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Someone001&layout=compact&hide_border=true&bg_color=050806&title_color=39FF70&text_color=E9F5EC" alt="Most used languages for Someone001" />
+![GitHub statistics for Someone001](https://github-readme-stats-fast.vercel.app/api?username=Someone001&show_icons=true&hide_border=true&bg_color=050806&title_color=39FF70&icon_color=39FF70&text_color=E9F5EC&ring_color=39FF70)
+![Most used languages for Someone001](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Someone001&layout=compact&hide_border=true&bg_color=050806&title_color=39FF70&text_color=E9F5EC)
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=Someone001&hide_border=true&background=050806&ring=39FF70&fire=39FF70&currStreakLabel=A3FFB5&sideLabels=8CA896&currStreakNum=E9F5EC&sideNums=E9F5EC&dates=8CA896&stroke=102319" alt="GitHub contribution streak for Someone001" />
+![GitHub contribution streak for Someone001](https://streak-stats.demolab.com?user=Someone001&hide_border=true&background=050806&ring=39FF70&fire=39FF70&currStreakLabel=A3FFB5&sideLabels=8CA896&currStreakNum=E9F5EC&sideNums=E9F5EC&dates=8CA896&stroke=102319)
 
 <br /><br />
 
@@ -181,7 +181,7 @@ SYSTEMS & VCS    :: Git · GitHub · Docker
 
 <br />
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+![Section divider](./assets/divider.svg)
 
 ### `07 // CONNECTION TERMINAL`
 
