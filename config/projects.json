@@ -1,0 +1,38 @@
+{
+  "username": "Someone001",
+  "featured_exclude": [
+    "Outsight",
+    "Markify",
+    "not-ur-ai-slop"
+  ],
+  "exclude_repos": [
+    "Someone001"
+  ],
+  "pinned": [
+    "SIH-Argus",
+    "Pratikar-Maharashtra-Seva",
+    "OIL-SPILL"
+  ],
+  "include_forks": false,
+  "include_archived": false,
+  "require_description_or_readme": true,
+  "min_size_kb": 5,
+  "max_auto_projects": 6,
+  "default_category": "SOFTWARE",
+  "category_rules": {
+    "CYBERSECURITY": [
+      "cybersecurity", "security", "soc", "easm", "pentest", "osint",
+      "siem", "infosec", "threat", "scanner", "sentinel", "argus"
+    ],
+    "PRIVACY / CIVIC TECH": [
+      "privacy", "civic", "pwa", "offline-first", "safety", "pratikar"
+    ],
+    "AI / VISION": [
+      "ai", "ml", "deep-learning", "computer-vision", "llm", "agent"
+    ],
+    "WEB / FULL-STACK": [
+      "react", "vite", "nextjs", "fastapi", "fullstack", "web", "webapp",
+      "typescript", "javascript", "html", "vercel"
+    ]
+  }
+}

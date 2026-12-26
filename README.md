@@ -25,9 +25,14 @@
 
 <br />
 
-![Section divider](./assets/divider.svg)
+<!-- 03 // PROJECT ARCHIVE -->
+<div align="center">
 
-### `03 // PROJECT ARCHIVE`
+<img src="./assets/header-archive.png" width="100%" alt="03 // PROJECT ARCHIVE — Classified Technical Dossiers" />
+
+</div>
+
+<br />
 
 <a href="https://github.com/Someone001/Outsight">
   <img src="./assets/project-graphics/outsight.gif" width="100%" alt="DOSSIER 001 — OUTSIGHT: External Attack Surface Monitoring and Infrastructure Drift Detection" />
@@ -86,6 +91,19 @@
 
 <br />
 
+#### `AUTO-DISCOVERED INDEX`
+
+<!-- AUTO-PROJECTS:START -->
+| Dossier | Classification | Primary Stack | Briefing |
+| :--- | :--- | :--- | :--- |
+| [**SIH-Argus**](https://github.com/Someone001/SIH-Argus) | `CYBERSECURITY` | `Python` | Argus is an automated oversight platform designed for regulatory bodies and national cybersecurity authorities (such as NCIIPC)… |
+| [**Pratikar-Maharashtra-Seva**](https://github.com/Someone001/Pratikar-Maharashtra-Seva) | `PRIVACY / CIVIC TECH` | `TypeScript` | Privacy-first, offline-capable Progressive Web App (PWA) empowering victims of non-consensual intimate imagery (NCII)… |
+| [**Sentinel-lite**](https://github.com/Someone001/Sentinel-lite) | `CYBERSECURITY` | `Python` | A real-time network intrusion detection and monitoring tool for Windows. It sniffs live traffic on your network, discovers every… |
+| [**Polaris-SIH**](https://github.com/Someone001/Polaris-SIH) | `WEB / FULL-STACK` | `JavaScript` | Smart India Hackathon 2026 — Problem Statement: SIH26063 |
+<!-- AUTO-PROJECTS:END -->
+
+<br />
+
 <!-- 04 // TECHNICAL ARSENAL -->
 <div align="center">
 
@@ -95,9 +113,14 @@
 
 <br />
 
-![Section divider](./assets/divider.svg)
+<!-- 05 // ACTIVITY MONITOR -->
+<div align="center">
 
-### `05 // ACTIVITY MONITOR`
+<img src="./assets/header-activity.png" width="100%" alt="05 // ACTIVITY MONITOR — Verified GitHub Telemetry" />
+
+</div>
+
+<br />
 
 <div align="center">
 
