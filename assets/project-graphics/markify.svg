@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190" role="img" aria-label="PROJECT 002 — MARKIFY Attendance and Record Integrity">
+  <rect width="460" height="190" rx="8" fill="#0A100C" stroke="#102319" stroke-width="1.5"/>
+  <text x="20" y="28" font-family="ui-monospace, monospace" font-size="9.5" fill="#8CA896" letter-spacing="1.4">DOSSIER 002 // ATTENDANCE &amp; INTEGRITY</text>
+  <line x1="20" y1="38" x2="440" y2="38" stroke="#102319"/>
+  <text x="20" y="74" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#E9F5EC">MARKIFY</text>
+  <text x="20" y="94" font-family="ui-monospace, monospace" font-size="10" fill="#A3FFB5">SMARTATTEND PIPELINE</text>
+  <text x="20" y="124" font-family="ui-monospace, monospace" font-size="9.5" fill="#8CA896">CPU-optimized facial</text>
+  <text x="20" y="140" font-family="ui-monospace, monospace" font-size="9.5" fill="#8CA896">attendance monitoring</text>
+  <text x="20" y="166" font-family="ui-monospace, monospace" font-size="9" fill="#8CA896">Python · TS · Docker</text>
+  <!-- Abstract scan frame + face geometry -->
+  <g transform="translate(275, 58)">
+    <rect x="0" y="0" width="96" height="96" fill="none" stroke="#102319" stroke-width="1.2"/>
+    <path d="M0 16 V0 H16 M80 0 H96 V16 M0 80 V96 H16 M80 96 H96 V80" fill="none" stroke="#39FF70" stroke-width="1.6"/>
+    <ellipse cx="48" cy="48" rx="22" ry="28" fill="none" stroke="#A3FFB5" stroke-width="1" stroke-dasharray="3 3"/>
+    <circle cx="38" cy="42" r="2.2" fill="#39FF70"/>
+    <circle cx="58" cy="42" r="2.2" fill="#39FF70"/>
+    <line x1="48" y1="45" x2="48" y2="56" stroke="#39FF70" stroke-width="1"/>
+    <path d="M40 62 Q48 68 56 62" fill="none" stroke="#A3FFB5" stroke-width="1.1"/>
+    <line x1="8" y1="50" x2="88" y2="50" stroke="#39FF70" stroke-width="1" stroke-opacity="0.7"/>
+  </g>
+  <!-- Record chain -->
+  <g transform="translate(390, 68)">
+    <rect x="0" y="0" width="44" height="16" rx="2" fill="#102319" stroke="#39FF70" stroke-width="0.9"/>
+    <text x="22" y="11" font-family="ui-monospace, monospace" font-size="7.5" fill="#E9F5EC" text-anchor="middle">REC #01</text>
+    <line x1="22" y1="16" x2="22" y2="28" stroke="#39FF70" stroke-width="1"/>
+    <rect x="0" y="28" width="44" height="16" rx="2" fill="#102319" stroke="#39FF70" stroke-width="0.9"/>
+    <text x="22" y="39" font-family="ui-monospace, monospace" font-size="7.5" fill="#E9F5EC" text-anchor="middle">REC #02</text>
+    <line x1="22" y1="44" x2="22" y2="56" stroke="#39FF70" stroke-width="1"/>
+    <rect x="0" y="56" width="44" height="16" rx="2" fill="#102319" stroke="#A3FFB5" stroke-width="0.9"/>
+    <text x="22" y="67" font-family="ui-monospace, monospace" font-size="7.5" fill="#A3FFB5" text-anchor="middle">HASH</text>
+  </g>
+</svg>

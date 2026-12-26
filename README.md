@@ -1,97 +1,167 @@
 <div align="center">
 
-<!-- Terminal Header -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=2800&pause=900&color=35D0BA&center=true&vCenter=true&width=760&height=52&lines=srijan%40github%3A~%24+whoami;Srijan+Banerjee;Cybersecurity+Student+%7C+Software+Developer+%7C+Builder;Building+Practical+Security+Tools+%26+Open+Source" alt="Animated typing introduction for Srijan Banerjee" />
-
-<br />
-
-`cybersecurity` · `software engineering` · `security tooling` · `open source`
-
-<br />
-
-[![GitHub](https://img.shields.io/badge/GitHub-Someone001-0D1117?style=flat-square&logo=github&logoColor=35D0BA&labelColor=0D1117&color=1F2937)](https://github.com/Someone001)
-[![Primary Focus](https://img.shields.io/badge/Focus-Attack_Surface_%26_SOC_Analytics-0D1117?style=flat-square&labelColor=0D1117&color=35D0BA)](https://github.com/Someone001/Outsight)
+<!-- 00 — ACCESS GATE -->
+<img src="./assets/hero.svg" width="100%" alt="SRIJAN // ACCESS GRANTED — Access granted. Enter the mind of a builder." />
 
 </div>
 
----
+<br />
 
-### `> 01 // ABOUT`
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-```text
-user      : Srijan Banerjee
-role      : Cybersecurity Student | Software Developer | Builder
-focus     : Practical security tooling, defensive monitoring, full-stack systems
-interests : External attack surface monitoring, SOC analytics, privacy-first software
-```
-
-I design and build practical software at the intersection of **cybersecurity** and **full-stack engineering**—ranging from local-first attack surface drift detection and regulatory SOC analytics to privacy-preserving web applications and open-source developer tools.
-
----
-
-### `> 02 // FEATURED PROJECTS`
-
-#### Priority Builds
-
-| Project | Domain | Stack | Overview |
-| :--- | :--- | :--- | :--- |
-| [**Outsight**](https://github.com/Someone001/Outsight) | Cybersecurity / EASM | `Python` `FastAPI` `React` `TypeScript` | Open-source, local-first External Attack Surface Monitoring and Infrastructure Drift Detection. Tracks authorized domains using immutable SQLite snapshots to surface evidence-backed changes in DNS, TLS, and HTTP configuration. |
-| [**Markify**](https://github.com/Someone001/Markify) | Computer Vision / Web | `Python` `TypeScript` `CSS` `Docker` | SmartAttend — a CPU-optimized classroom attendance monitoring system built with computer vision and deep learning pipelines, extending the *Engineered Science* (2026) base paper with practical classroom deployment upgrades. |
-| [**not-ur-ai-slop**](https://github.com/Someone001/not-ur-ai-slop) | Developer Tooling / UI | `TypeScript` `React` `Tailwind CSS` `Framer Motion` | Open-source web craft skill for AI coding agents designed to replace generic static templates with brand-driven, motion-choreographed web experiences using Lenis smooth scroll, React 19, and Framer Motion. |
-
-#### Additional Systems
-
-| Project | Domain | Stack | Overview |
-| :--- | :--- | :--- | :--- |
-| [**SIH-Argus**](https://github.com/Someone001/SIH-Argus) | Cybersecurity / SOC | `Python` `FastAPI` `React` `Tailwind CSS` | Supervisory analytics platform built for SIH 2026 (NCIIPC — SIH26157) to evaluate SOC effectiveness using evidence-grounded oversight: catching triage shortcuts, detecting silent blind spots, and benchmarking entities against peer cohorts. |
-| [**Pratikar Maharashtra Seva**](https://github.com/Someone001/Pratikar-Maharashtra-Seva) | Privacy / Civic Tech | `TypeScript` `JavaScript` `CSS` `HTML` | Privacy-first, offline-capable PWA helping victims of non-consensual intimate imagery, sextortion, and deepfakes enforce India's 24-hour statutory takedown rule under IT Rules 2021 with zero cloud requests and tamper-evident proof. |
-| [**OIL-SPILL**](https://github.com/Someone001/OIL-SPILL) | Web / Backend | `HTML` `Python` `JavaScript` | Full-stack web project with a Python backend, static frontend interface, automated verification tests (`test_verify.py`), and Vercel deployment configuration. |
-
----
-
-### `> 03 // TECH STACK`
+### `01 // OPERATOR PROFILE`
 
 ```text
-languages : Python · TypeScript · JavaScript · HTML · CSS
-frontend  : React · Vite · Tailwind CSS
-backend   : FastAPI
-tooling   : Git · GitHub
+> id
+operator   : Srijan Banerjee
+clearance  : Cybersecurity Student · Software Developer · Creative Engineer
+venture    : Founder, Ventex Creation
+directive  : Build systems that are secure by design, sharp in craft, and built to ship.
 ```
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=35D0BA" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=35D0BA" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=35D0BA" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-0D1117?style=flat-square&logo=react&logoColor=35D0BA" alt="React" />
-  <img src="https://img.shields.io/badge/Vite-0D1117?style=flat-square&logo=vite&logoColor=35D0BA" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0D1117?style=flat-square&logo=tailwindcss&logoColor=35D0BA" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=35D0BA" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=35D0BA" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=35D0BA" alt="CSS" />
-  <img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=35D0BA" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=35D0BA" alt="GitHub" />
-</p>
-
----
-
-### `> 04 // GITHUB ANALYTICS`
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Someone001&show_icons=true&hide_border=true&bg_color=00000000&title_color=35D0BA&icon_color=35D0BA&text_color=C9D1D9&ring_color=35D0BA&count_private=true" alt="Srijan Banerjee's GitHub Statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Someone001&layout=compact&hide_border=true&bg_color=00000000&title_color=35D0BA&text_color=C9D1D9" alt="Most Used Languages by Srijan Banerjee" />
+I operate at the intersection of **cybersecurity**, **full-stack engineering**, and **creative frontend systems**. Most of my work starts from a concrete problem—external exposure blind spots, unreliable attendance workflows, generic AI-generated interfaces, or SOC oversight—and turns it into working software that holds up outside a demo.
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=Someone001&hide_border=true&background=00000000&ring=35D0BA&fire=35D0BA&currStreakLabel=35D0BA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=1F2937" alt="GitHub Contribution Streak" />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-</div>
+### `02 // VENTURE NETWORK`
 
----
+```text
+VENTEX CREATION
+"Built to grow. Made to scale."
 
-### `> 05 // 3D CONTRIBUTION GRAPH`
+role     : Founder
+focus    : Creative digital studio & product development
+scope    : Brand-driven web experiences, engineering craft, scalable digital products
+```
 
 <div align="center">
+  <img src="./assets/network-map.svg" width="100%" alt="Topology map connecting Ventex Creation, Srijan, and priority repositories Outsight, Markify, and not-ur-ai-slop" />
+</div>
+
+<br />
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### `03 // PROJECT ARCHIVE`
+
+> Classified technical dossiers for verified public repositories.
+
+#### `DOSSIER 001` — Outsight *(Priority System)*
+
+<a href="https://github.com/Someone001/Outsight">
+  <img src="./assets/project-graphics/outsight.gif" width="100%" alt="PROJECT 001 — OUTSIGHT: External Attack Surface Monitoring and Infrastructure Drift Detection" />
+</a>
+
+> Open-source, local-first External Attack Surface Monitoring and Infrastructure Drift Detection. Tracks authorized domains using immutable SQLite snapshots to surface evidence-backed changes in DNS, TLS, and HTTP configuration.  
+> **Stack:** `Python` `FastAPI` `React` `TypeScript` · **[Inspect Repository →](https://github.com/Someone001/Outsight)**
+
+<br />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Someone001/Markify">
+        <img src="./assets/project-graphics/markify.gif" width="100%" alt="PROJECT 002 — MARKIFY: Attendance and Record Integrity" />
+      </a>
+      <br />
+      <strong><code>002</code> Markify</strong><br />
+      SmartAttend — CPU-optimized classroom attendance monitoring system using computer vision and deep learning pipelines, extending the <em>Engineered Science</em> (2026) base paper.<br />
+      <code>Python</code> <code>TypeScript</code> <code>Docker</code> · <a href="https://github.com/Someone001/Markify">Inspect Repo →</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Someone001/not-ur-ai-slop">
+        <img src="./assets/project-graphics/not-ur-ai-slop.gif" width="100%" alt="PROJECT 003 — NOT-UR-AI-SLOP: Design Intelligence for AI Coding Agents" />
+      </a>
+      <br />
+      <strong><code>003</code> not-ur-ai-slop</strong><br />
+      Open-source web craft skill for AI coding agents replacing generic static templates with brand-driven, motion-choreographed experiences using React 19, Lenis, and Framer Motion.<br />
+      <code>TypeScript</code> <code>React</code> <code>Tailwind CSS</code> · <a href="https://github.com/Someone001/not-ur-ai-slop">Inspect Repo →</a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+#### `SECONDARY ARCHIVE`
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Someone001/SIH-Argus">
+        <img src="./assets/project-graphics/argus.svg" width="100%" alt="PROJECT 004 — SIH-ARGUS: SOC Assessment Analytics" />
+      </a>
+      <br />
+      <strong><code>004</code> SIH-Argus</strong><br />
+      SOC oversight analytics for SIH 2026 (NCIIPC — SIH26157): catches triage shortcuts and silent blind spots.<br />
+      <a href="https://github.com/Someone001/SIH-Argus">Inspect Repo →</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Someone001/Pratikar-Maharashtra-Seva">
+        <img src="./assets/project-graphics/pratikar.svg" width="100%" alt="PROJECT 005 — PRATIKAR: Civic Technology" />
+      </a>
+      <br />
+      <strong><code>005</code> Pratikar</strong><br />
+      Privacy-first, offline-capable PWA helping victims enforce India's 24-hour takedown rule under IT Rules 2021.<br />
+      <a href="https://github.com/Someone001/Pratikar-Maharashtra-Seva">Inspect Repo →</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/Someone001/OIL-SPILL">
+        <img src="./assets/project-graphics/oil-spill.svg" width="100%" alt="PROJECT 006 — OIL-SPILL: Full-Stack Web Project" />
+      </a>
+      <br />
+      <strong><code>006</code> OIL-SPILL</strong><br />
+      Full-stack web project with a Python backend, static frontend, automated tests, and Vercel config.<br />
+      <a href="https://github.com/Someone001/OIL-SPILL">Inspect Repo →</a>
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### `04 // TECHNICAL ARSENAL`
+
+```text
+LANGUAGES        :: Python · TypeScript · JavaScript · HTML · CSS
+FRONTEND         :: React · Vite · Tailwind CSS
+BACKEND          :: FastAPI
+SYSTEMS & VCS    :: Git · GitHub · Docker
+```
+
+<br />
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### `05 // RESEARCH & DEVELOPMENT`
+
+```text
+[01] Cybersecurity                 :: Defensive engineering, secure defaults, threat visibility
+[02] Attack Surface Intelligence   :: Asset discovery, historical snapshots, drift detection
+[03] Full-Stack Engineering        :: API design, typed frontends, local-first architectures
+[04] AI-Assisted Development       :: Agent workflows, craft-driven code generation
+[05] Creative Technology           :: Motion-choreographed interfaces, visual systems
+[06] Automation & Systems          :: CI/CD workflows, scheduled pipelines, verification tests
+```
+
+<br />
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### `06 // ACTIVITY MONITOR`
+
+<div align="center">
+
+<img height="162" src="https://github-readme-stats.vercel.app/api?username=Someone001&show_icons=true&hide_border=true&bg_color=050806&title_color=39FF70&icon_color=39FF70&text_color=E9F5EC&ring_color=39FF70&count_private=true" alt="GitHub statistics for Someone001" />
+<img height="162" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Someone001&layout=compact&hide_border=true&bg_color=050806&title_color=39FF70&text_color=E9F5EC" alt="Most used languages for Someone001" />
+
+<br />
+
+<img src="https://streak-stats.demolab.com?user=Someone001&hide_border=true&background=050806&ring=39FF70&fire=39FF70&currStreakLabel=A3FFB5&sideLabels=8CA896&currStreakNum=E9F5EC&sideNums=E9F5EC&dates=8CA896&stroke=102319" alt="GitHub contribution streak for Someone001" />
+
+<br /><br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-green.svg" />
@@ -99,13 +169,7 @@ tooling   : Git · GitHub
   <img alt="3D GitHub contribution calendar for Someone001" src="./profile-3d-contrib/profile-night-green.svg" width="100%" />
 </picture>
 
-</div>
-
----
-
-### `> 06 // CONTRIBUTION ACTIVITY`
-
-<div align="center">
+<br />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Someone001/Someone001/output/github-contribution-grid-snake-dark.svg" />
@@ -115,10 +179,16 @@ tooling   : Git · GitHub
 
 </div>
 
----
+<br />
 
-<div align="center">
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-`built with focus · maintained via GitHub Actions`
+### `07 // CONNECTION TERMINAL`
 
-</div>
+```text
+> channels
+github   : https://github.com/Someone001
+venture  : Ventex Creation
+
+END OF SESSION. NOT END OF BUILDING._
+```

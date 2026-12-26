@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 190" width="460" height="190" role="img" aria-label="PROJECT 003 — NOT-UR-AI-SLOP Design Intelligence for AI Coding Agents">
+  <rect width="460" height="190" rx="8" fill="#0A100C" stroke="#102319" stroke-width="1.5"/>
+  <text x="20" y="28" font-family="ui-monospace, monospace" font-size="9.5" fill="#8CA896" letter-spacing="1.4">DOSSIER 003 // DESIGN INTELLIGENCE</text>
+  <line x1="20" y1="38" x2="440" y2="38" stroke="#102319"/>
+  <text x="20" y="74" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#E9F5EC">NOT-UR-AI-SLOP</text>
+  <text x="20" y="94" font-family="ui-monospace, monospace" font-size="10" fill="#A3FFB5">AGENT WEB CRAFT SKILL</text>
+  <text x="20" y="166" font-family="ui-monospace, monospace" font-size="9" fill="#8CA896">React 19 · TS · Lenis · Framer</text>
+  <!-- Left: generic grid -->
+  <g transform="translate(20, 110)">
+    <rect x="0" y="0" width="38" height="16" rx="2" fill="#102319" stroke="#8CA896" stroke-opacity="0.5"/>
+    <rect x="44" y="0" width="38" height="16" rx="2" fill="#102319" stroke="#8CA896" stroke-opacity="0.5"/>
+    <rect x="0" y="22" width="38" height="16" rx="2" fill="#102319" stroke="#8CA896" stroke-opacity="0.5"/>
+    <rect x="44" y="22" width="38" height="16" rx="2" fill="#102319" stroke="#8CA896" stroke-opacity="0.5"/>
+  </g>
+  <!-- Transform arrow -->
+  <text x="230" y="128" font-family="ui-monospace, monospace" font-size="16" fill="#39FF70" text-anchor="middle">→</text>
+  <!-- Right: intentional layout -->
+  <g transform="translate(270, 58)">
+    <rect x="0" y="0" width="166" height="108" rx="4" fill="#050806" stroke="#39FF70" stroke-width="1"/>
+    <rect x="12" y="12" width="84" height="12" rx="2" fill="#E9F5EC" opacity="0.9"/>
+    <rect x="12" y="30" width="54" height="6" rx="1" fill="#39FF70" opacity="0.8"/>
+    <rect x="12" y="48" width="94" height="46" rx="3" fill="#102319" stroke="#39FF70" stroke-opacity="0.45"/>
+    <rect x="114" y="48" width="40" height="20" rx="2" fill="#102319" stroke="#A3FFB5" stroke-opacity="0.45"/>
+    <rect x="114" y="74" width="40" height="20" rx="2" fill="#102319" stroke="#FFBD59" stroke-opacity="0.6"/>
+  </g>
+</svg>

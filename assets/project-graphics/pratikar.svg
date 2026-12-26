@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 130" width="300" height="130" role="img" aria-label="PROJECT 005 — PRATIKAR Privacy-First Civic Tech">
+  <rect width="300" height="130" rx="6" fill="#0A100C" stroke="#102319" stroke-width="1.3"/>
+  <text x="14" y="24" font-family="ui-monospace, monospace" font-size="8.5" fill="#8CA896" letter-spacing="1.2">005 // CIVIC TECH</text>
+  <text x="14" y="52" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#E9F5EC">PRATIKAR</text>
+  <text x="14" y="70" font-family="ui-monospace, monospace" font-size="9" fill="#A3FFB5">OFFLINE-FIRST PWA</text>
+  <text x="14" y="108" font-family="ui-monospace, monospace" font-size="8.5" fill="#8CA896">TS · Zero Cloud · WCAG</text>
+  <!-- Shield / protection node -->
+  <g transform="translate(224, 42)">
+    <path d="M24 0 L48 10 V30 C48 48 36 58 24 64 C12 58 0 48 0 30 V10 Z" fill="#102319" stroke="#39FF70" stroke-width="1.3"/>
+    <circle cx="24" cy="30" r="6" fill="none" stroke="#A3FFB5" stroke-width="1.2"/>
+    <circle cx="24" cy="30" r="2" fill="#39FF70"/>
+  </g>
+</svg>
