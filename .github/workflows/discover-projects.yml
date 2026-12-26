@@ -24,10 +24,13 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Run discovery engine unit tests
+        run: python -m unittest discover -s tests -v
+
       - name: Run project discovery script
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python scripts/discover_projects.py --config config/projects.json --readme README.md
+        run: python scripts/discover_projects.py --config config/projects.json --catalog projects.json --readme README.md --verbose
 
       - name: Commit and push README if changed
         run: |

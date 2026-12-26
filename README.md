@@ -38,7 +38,11 @@
   <img src="./assets/project-graphics/outsight.gif" width="100%" alt="DOSSIER 001 — OUTSIGHT: External Attack Surface Monitoring and Infrastructure Drift Detection" />
 </a>
 
-> **Outsight** — Open-source, local-first External Attack Surface Monitoring and Infrastructure Drift Detection. Tracks authorized domains using immutable SQLite snapshots to surface evidence-backed changes in DNS, TLS, and HTTP configuration. · **[Inspect Repository →](https://github.com/Someone001/Outsight)**
+> **<code>001</code> OUTSIGHT** · `CYBERSECURITY / EASM` · *v0.1.0 Public Beta (MIT)*  
+> **Problem:** Domain owners lose visibility as DNS records shift, subdomains appear, certificates age, and HTTP/TLS configs drift.  
+> **System:** Open-source, local-first External Attack Surface Monitoring and Infrastructure Drift Detection for explicitly authorized domains.  
+> **Architecture:** Immutable historical snapshots in local SQLite with deterministic diffing to surface evidence-backed changes.  
+> **Stack:** `Python` `FastAPI` `React` `TypeScript` `SQLite` `Docker` · **[Access Repository →](https://github.com/Someone001/Outsight)**
 
 <br />
 
@@ -49,14 +53,20 @@
         <img src="./assets/project-graphics/markify.gif" width="100%" alt="DOSSIER 002 — MARKIFY: Attendance and Record Integrity" />
       </a>
       <br />
-      <strong><code>002</code> Markify</strong> — CPU-optimized classroom facial attendance monitoring system extending the <em>Engineered Science</em> (2026) base paper. · <a href="https://github.com/Someone001/Markify">Inspect Repo →</a>
+      <strong><code>002</code> MARKIFY</strong> · <code>COMPUTER VISION</code><br />
+      <strong>Problem:</strong> Classroom attendance requires practical, CPU-friendly vision pipelines.<br />
+      <strong>System:</strong> SmartAttend — facial attendance monitoring extending the <em>Engineered Science</em> (2026) base paper.<br />
+      <strong>Stack:</strong> <code>Python</code> <code>TypeScript</code> <code>Docker</code> · <a href="https://github.com/Someone001/Markify">Access Repo →</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Someone001/not-ur-ai-slop">
         <img src="./assets/project-graphics/not-ur-ai-slop.gif" width="100%" alt="DOSSIER 003 — NOT-UR-AI-SLOP: Design Intelligence for AI Coding Agents" />
       </a>
       <br />
-      <strong><code>003</code> not-ur-ai-slop</strong> — Open-source web craft skill for AI coding agents focused on brand-driven, motion-choreographed React experiences. · <a href="https://github.com/Someone001/not-ur-ai-slop">Inspect Repo →</a>
+      <strong><code>003</code> NOT-UR-AI-SLOP</strong> · <code>MOTION UI TOOLING</code><br />
+      <strong>Problem:</strong> AI agents default to static, generic card-grid websites.<br />
+      <strong>System:</strong> Open-source web craft skill pairing structured agent rules with React 19, Lenis, and Framer Motion.<br />
+      <strong>Stack:</strong> <code>TypeScript</code> <code>React</code> <code>Tailwind CSS</code> · <a href="https://github.com/Someone001/not-ur-ai-slop">Access Repo →</a>
     </td>
   </tr>
 </table>
