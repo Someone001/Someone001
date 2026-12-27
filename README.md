@@ -108,6 +108,7 @@
 | :--- | :--- | :--- | :--- |
 | [**SIH-Argus**](https://github.com/Someone001/SIH-Argus) | `CYBERSECURITY` | `Python` | Argus is an automated oversight platform designed for regulatory bodies and national cybersecurity authorities (such as NCIIPC)… |
 | [**Pratikar-Maharashtra-Seva**](https://github.com/Someone001/Pratikar-Maharashtra-Seva) | `PRIVACY / CIVIC TECH` | `TypeScript` | Privacy-first, offline-capable Progressive Web App (PWA) empowering victims of non-consensual intimate imagery (NCII)… |
+| [**Agent-Guard**](https://github.com/Someone001/Agent-Guard) | `PRIVACY / CIVIC TECH` | `Python` | AgentGuard is a static pre-execution safety check for AI coding agents, with 15 rules covering destructive deletes, secret leaks… |
 | [**Sentinel-lite**](https://github.com/Someone001/Sentinel-lite) | `CYBERSECURITY` | `Python` | A real-time network intrusion detection and monitoring tool for Windows. It sniffs live traffic on your network, discovers every… |
 | [**Polaris-SIH**](https://github.com/Someone001/Polaris-SIH) | `WEB / FULL-STACK` | `JavaScript` | Smart India Hackathon 2026 — Problem Statement: SIH26063 |
 <!-- AUTO-PROJECTS:END -->
